@@ -1,0 +1,8 @@
+# /etc/login.defs  (applies to users created after the change)
+PASS_MAX_DAYS   30
+PASS_MIN_DAYS   2
+PASS_WARN_AGE   7
+
+# Existing users (root and the main user) were updated with:
+#   sudo chage --mindays 2 --maxdays 30 --warndays 7 <user>
+#   sudo chage -l <user>

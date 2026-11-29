@@ -1,0 +1,7 @@
+# Virtual machine files: large, and they contain password hashes
+*.vdi
+*.vbox
+*.vbox-prev
+*.qcow2
+Logs/
+Snapshots/

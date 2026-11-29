@@ -1,0 +1,3 @@
+# root's crontab (sudo crontab -u root -e)
+# minute  hour  day  month  weekday  command
+*/10      *     *    *      *        bash /usr/local/bin/monitoring.sh

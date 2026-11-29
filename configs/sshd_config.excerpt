@@ -1,0 +1,5 @@
+# /etc/ssh/sshd_config
+# The leading "#" was removed from both lines, then: sudo systemctl restart ssh
+
+Port 4242
+PermitRootLogin no

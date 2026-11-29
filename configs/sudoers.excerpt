@@ -1,0 +1,16 @@
+# /etc/sudoers (edited with: sudo visudo)
+# Only the lines relevant to the project are shown.
+
+Defaults        env_reset
+Defaults        log_input,log_output
+Defaults        logfile="/var/log/sudo/sudo.log"
+Defaults        requiretty
+Defaults        secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin"
+Defaults        passwd_tries=3
+Defaults        badpass_message="<custom message>"
+Defaults        mail_badpass
+Defaults        use_pty
+
+# Who may run what:  user  host=(run_as_user:run_as_group)  commands
+root    ALL=(ALL:ALL) ALL
+%sudo   ALL=(ALL:ALL) ALL
